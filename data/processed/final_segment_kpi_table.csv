@@ -1,0 +1,5 @@
+Segment,Total_Patients,Repeat_Visit_Rate_Pct,Reactivation_Rate_Pct,Subsequent_Admission_Rate_30d_Pct,Repeat_Visit_Target_Pct,Reactivation_Target_Pct,Subsequent_Admission_Monitoring
+Dormant / Low-Value,19466,56.000205486489264,39.664029590054454,0.0,60,45,Maintain monitoring
+Established High-Value,36925,100.0,93.45700744752877,4.02,100,95,Monitor; investigate increases
+Recently Active,19355,99.53500387496771,95.90286747610438,2.41,100,97,Monitor; investigate increases
+At-Risk / Moderate-Value,41944,98.19521266450505,81.65172611100515,1.32,99,86,Monitor; investigate increases

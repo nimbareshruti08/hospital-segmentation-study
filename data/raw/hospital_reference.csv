@@ -1,0 +1,5 @@
+hospital_id,hospital_name,bed_capacity,city
+HOSP_01,Hyderabad Central Hospital,350,Hyderabad
+HOSP_02,Secunderabad City Hospital,280,Hyderabad
+HOSP_03,Madhapur Community Hospital,220,Hyderabad
+HOSP_04,Kukatpally General Hospital,180,Hyderabad
