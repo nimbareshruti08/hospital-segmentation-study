@@ -77,8 +77,8 @@ KPIs: ₹ 3.61bn Gross Billing | ₹ 228.28M Total GST | ₹ 2.98bn Payment Rece
 
 Highlights: Gross billing vs. cash realization by visit type, collection efficiency (%) across payer categories, monthly billing-to-collection gap, and facility-wise uncollected receivables.
 
-📄 **[View Full 3-Page Power BI PDF Report](Hospital_Network_Intelligence_Report.pdf)** | 📂 **[Download Interactive Power BI File (.pbix)](https://drive.google.com/file/d/11wbrJaC-FT5tNvTgqDb2TtDyH3UFnIYH/view?usp=sharing)**
-
+- 📄 [View Full 3-Page Power BI PDF Report](Hospital_Network_Intelligence_Report.pdf)
+- 📂 [Download Interactive Power BI File (.pbix)](https://drive.google.com/file/d/11wbrJaC-FT5tNvTgqDb2TtDyH3UFnIYH/view?usp=sharing)
 Methodology
 Data understanding and quality assessment
 
